@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CV Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>Professional CV Generator</h1>
+
+  <!-- BASIC INFO -->
+  <section>
+    <h2>Basic Information</h2>
+    <input id="name" placeholder="FULL NAME">
+    <input id="address" placeholder="Address">
+    <input id="contact" placeholder="Phone | Email | LinkedIn | Portfolio">
+  </section>
+
+  <!-- OBJECTIVE -->
+  <section>
+    <h2>Objective</h2>
+    <textarea id="objective"></textarea>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <h2>Education</h2>
+    <div id="education"></div>
+    <button onclick="addField('education')">+ Add Education</button>
+  </section>
+
+  <!-- PROJECTS -->
+  <section>
+    <h2>Projects</h2>
+    <div id="projects"></div>
+    <button onclick="addField('projects')">+ Add Project</button>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Skills</h2>
+    <textarea id="skills" placeholder="Technical, Soft, Other skills"></textarea>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <h2>Experience</h2>
+    <div id="experience"></div>
+    <button onclick="addField('experience')">+ Add Experience</button>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section>
+    <h2>Certifications</h2>
+    <div id="certifications"></div>
+    <button onclick="addField('certifications')">+ Add Certification</button>
+  </section>
+
+  <!-- LANGUAGES -->
+  <section>
+    <h2>Languages</h2>
+    <input id="languages" placeholder="English, Hindi, etc">
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section>
+    <h2>Achievements</h2>
+    <div id="achievements"></div>
+    <button onclick="addField('achievements')">+ Add Achievement</button>
+  </section>
+
+  <button class="download" onclick="generatePDF()">Download PDF</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
